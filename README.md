@@ -11,7 +11,7 @@ Technologies Used
 - IEEE 802.1Q Trunking
 - Inter-VLAN Routing
 - Cisco Routers and Switches
-- RIP v2 (if configured)
+- RIP v2 (Routing information protocol)
 
 Project Features
 
